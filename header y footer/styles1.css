@@ -1,0 +1,7 @@
+.navbar .nav-link {
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #c9a86a !important;
+}
